@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Titulo de la pagina que aparece en la pestaña del navegador -->
+    <title>Oftalmisalud</title>
+
+    <!-- Enlazar el html con la hoja de estilos externa -->
+     <link rel="stylesheet" href="assets/css/styles.css">
+
+     <!-- Enlazar el HTML con el favicon -->
+      <link rel="shortcut icon" href="assets/img/favicon.ico" type="image/x-icon">
+
+      <!-- Enlazar HTML con fuentes externas de Google Fonts -->
+      <link rel="preconnect" href="https://fonts.googleapis.com">
+      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+      <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+      
+      <!-- Enlazar Html con la libreria de inconno font-awwesome -->
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+
+    </head>
+<body>
+    <!-- Cabecera de la pagina -->
+    <header id="header" class="padding-xs sticky-top">
+        <div class="container">
+            <!-- Flexbox padre -->
+            <div class="nav-bar">
+                <!-- logo -->
+                <div class="nav-log wobble-hor-bottom">
+                    <a href="#">
+                        <img class="img-fluid" src="assets/img/logo_oftalmisalud.png" alt="">
+                    </a>
+                </div>
+
+             <!-- Menu hamburguesa (icono de lineas horizontales)-->
+             <div class="nav-menu-toggle"> 
+                <i class="fa-solid fa-bars"></i>
+             </div>
+        
+                <!-- Barra de menu -->
+                 <nav class="nav-menu">
+                    <a class="nav-menu-link nav-menu-link-active" href="#">Inicio</a>
+                    <a class="nav-menu-link" href="#">Nosotros</a>
+                    <a class="nav-menu-link" href="#">Servicios</a>
+                    <a class="nav-menu-link" href="#">Blog</a>
+                    <a class="nav-menu-link" href="#">Contactos</a>
+                 </nav>
+            </div>
+        </div>
+
+    </header>
+
+    <!-- Contenido principal de la pagina -->
+    <main>
+        <!-- Banner -->
+        <section id="banner">
+            <img class="img-fluid" src="assets/img/banner.jpg" alt="">
+
+        </section>
+
+
+        <!-- Quienes somos -->
+        <section id="about" class="padding-xl">
+            <div class="container">
+                <h2>Quiénes somos</h2>
+                <!-- Crear un lorem de palabras fijas -> lorem50 loremX -->
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Rem sit magni minima. Non voluptatum cum quam amet, corrupti nesciunt molestias eveniet, rerum pariatur placeat doloremque deserunt qui magnam, doloribus repudiandae odit provident aut ducimus inventore voluptatem repellendus. Rerum illum ea sed iste cumque blanditiis alias quod. Atque, sunt libero. Nostrum?</p>
+            </div>
+
+        </section>
+
+        <!-- Seccion de servicios -->
+         <section id="services" class="padding-xl">
+            <div class="container">
+                <h2>Nuestros Servicios</h2>
+
+                <!-- Flexbox padre -->
+                <div class="row">
+                    <!-- Flexbox hijo 1 -->
+                    <div class="col">
+                        <!-- Tarjeta 1 -->
+                        <div class="card">
+                            <img class="img-fluid" src="assets/img/ocu1.jpg" alt="">
+                            <div class="card-container">
+                                <h3>Servicio 1</h3>
+                                <p>
+                                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Reprehenderit nobis, atque voluptatum eligendi unde consectetur velit rem nulla natus quibusdam.
+                                </p>
+                                <a class="service-buttom" href="#">Conoce más</a>
+                            </div>
+                        </div> <!-- Fin de Tarjeta 1 -->
+                    </div> <!-- Fin de Flexbox hijo 1 -->
+
+                    <!-- Flexbox hijo 2 -->
+                     <div class="col">
+                        <!-- Tarjeta 2 -->
+                        <div class="card">
+                            <img class="img-fluid" src="assets/img/ocu2.jpg" alt="">
+                            <div class="card-container">
+                                <h3>Servicio 2</h3>
+                                <p>
+                                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Reprehenderit nobis, atque voluptatum eligendi unde consectetur velit rem nulla natus quibusdam.
+                                </p>
+                                <a class="service-buttom" href="#">Conoce más</a>
+                            </div>
+                        </div> <!-- Fin de Tarjeta 2 -->
+                     </div> <!-- Fin de Flexbox hijo 2 -->
+
+                     <!-- Flexbox hijo 3 -->
+                      <div class="col">
+                        <!-- Tarjeta 3 -->
+                        <div class="card">
+                            <img class="img-fluid" src="assets/img/ocu3.jpg" alt="">
+                            <div class="card-container">
+                                <h3>Servicio 3</h3>
+                                <p>
+                                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Reprehenderit nobis, atque voluptatum eligendi unde consectetur velit rem nulla natus quibusdam.
+                                </p>
+                                <a class="service-buttom" href="#">Conoce más</a>
+                            </div>
+                        </div> <!-- Fin de Tarjeta 3 -->
+                      </div> <!-- Fin de Flexbox hijo 3 -->
+                </div> <!-- Fin del flexbox padre -->
+            </div>  <!-- Fin del container -->
+
+         </section>
+
+        <!-- Vision y Mision -->
+        <section id="vision" class="padding-xl">
+            <div class="container">
+                <h2>Vision y Mision</h2>
+    
+                <!-- Crear dos parrafos con un comando (p>lorem50)*2 -->
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Expedita nemo adipisci consequatur iusto recusandae quaerat nam facilis provident. In accusantium quasi iusto at nostrum vero soluta iure beatae placeat qui tempora ipsam, ullam eos aut consequatur unde dolor similique exercitationem sapiente fugit. Suscipit ut accusantium dolores similique, laudantium eligendi explicabo!</p>
+                <p>Quibusdam, iure repellendus minima vitae voluptas voluptatem pariatur, inventore in ratione vero quasi sunt sequi quo consectetur temporibus eveniet. Tempore sapiente fuga placeat quisquam, deleniti, dicta dignissimos odit incidunt ratione a sunt? Magnam nulla, eligendi rerum similique doloremque molestiae perferendis in quas consequatur laboriosam accusamus facilis voluptatem assumenda iusto iure.</p>
+                
+            </div>
+        </section>
+
+        <!-- Seccion de video -->
+         <section id="video">
+            <video class="vid-fluid" muted autoplay loop>
+                <source src="assets/video/cirugia.mp4" type="video/mp4">
+            </video>
+         </section>
+
+         <!-- Seccion de Tarifas -->
+          <section id="tarifas" class="padding-xl">
+            <div class="container">
+                <h2>Tarifas de Servicios</h2>
+                
+                <!-- Objeto Tabla -->
+                 <table class="tbl-tarifas">
+
+                    <!-- Titulo de la tabla -->
+                    <caption>Catalogo de Precios</caption>
+                    
+                    <!-- Cabecera de tabla -->
+                     <thead>
+                        <tr>
+                            <th>Descripcion del servicio</th>
+                            <th>Duracion</th>
+                            <th>Precio</th>
+                        </tr>
+                     </thead>
+
+                     <!-- Cuerpo de Tabla -->
+                      <tbody>
+                        <tr>
+                            <td>Medida de la vista</td>
+                            <td>30 minutos</td>
+                            <td>S/ 80.00</td>
+                        </tr>
+                        <tr>
+                            <td>Examen de campo visual</td>
+                            <td>20 minutos</td>
+                            <td>S/ 40.00</td>
+                        </tr>
+                        <tr>
+                            <td>Examen de fondo de ojo</td>
+                            <td>15 minutos</td>
+                            <td>S/ 50.00</td    >
+                        </tr>
+                      </tbody>
+
+                      <!-- Pie de Tabla -->
+                       <tfoot>
+                        <tr>
+                            <td colspan="3">(*) Precios actualizados al 14/05/2026</td>
+
+                        </tr>
+                       </tfoot>
+                 </table>
+
+            </div>
+          </section>
+            
+          <!-- Formulario de contacto -->
+          <section id="contact-form" class="padding-xl">
+            <div class="container">
+                <h2>Contáctanos</h2>
+                 
+                <!-- Obejto formulario -->
+                <form action="">
+                    <!-- Flexbox -->
+                     <div>
+                        <div>
+                            <input class="form-control" type="text" placeholder="Nombre">
+                        </div>
+                        <div>
+                            <input class="form-control" type="email" placeholder="Correo Electronico" >
+
+                        </div>
+                        <div>
+                            <input class="form-control" type="text" placeholder="Asunto">
+                        </div>
+                        <!-- A un elemento html se le puede añadir varias clases pero para ello se le deb separar el nombre con un spacio como en este caso "form-control form-control-noresize" -->
+                        <div>
+                            <textarea class="form-control form-control-noresize" placeholder="Mensaje" rows="6" cols="40"></textarea>
+                        </div>
+                        <div>
+                            <input class="form-control" type="text" placeholder="2+3=">
+                        </div>
+                        <div>
+                            <input type="checkbox">
+                            <label for="">He leido y acepto los 
+                            <a class="form-link" targe="_blank" href="https://www.utp.edu.pe/web/terminos-condiciones-uso-sitio-web">Terminos y condiciones</a>
+                            respecto al tratamineto y privacidad 
+                            de mis datos personales
+                            </label>
+                        </div>
+                        <div>
+                            <!-- &nbsp; esto crea un espacio de forma manual en este caso lo use para separar el icono de papel con el titulo del boton -->
+                            <button class="form-submit" type="submit"><i class="fa-solid fa-paper-plane"></i> &nbsp; Enviar Mensaje</button>
+                        </div>
+                     </div>
+
+                </form>
+
+            </div>
+
+
+          </section>
+
+    </main>
+
+    <!-- Pie de pagina  y ojo : el &copy es para hacer el logo de copyright-->
+    <footer id="footer" class="padding-xs">
+        <div class="container">
+            
+            <!-- Caja padre flexbox -->
+            <div class="footer-flexbox">
+                <!-- flexbox hijo 1 -->
+                <div>
+                    &copy; 2026 Oftalmisalud - Todos los derechos reservados
+                </div>
+                <!-- flexbox hijo 2 -->
+                <div>
+                    <!-- Facebook -->
+                    
+                    <a target="_blank" href="//www.facebook.com/UTP.Peru/">
+                          <i class="fa-brands fa-facebook"></i>
+                    </a>
+                    <!-- instagram -->
+
+                    <a target="_blank" href="https://www.instagram.com/universidadutp/">
+                            <i class="fa-brands fa-instagram"></i>
+                    </a>
+                    <!-- Youtube -->
+
+                    <a target="_blank" href="https://www.youtube.com/channel/UCLQEBv7WN0SgOFD_nRLraRQ">
+                            <i class="fa-brands fa-youtube"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

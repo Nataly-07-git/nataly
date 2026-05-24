@@ -1,0 +1,409 @@
+/* ---------------------- */
+/* Declarar variables CSS */
+/* ---------------------- */
+:root{
+    /* Paleta de Colores */
+    --color1 : #203646; /* Color del top-bar */
+    --color2 : #C8D4E2; /* Techo del top-bar */
+    --Color3 : #80BE79; /* Color Primario */
+    --color4 : #FFFFFF; /* Color blanco */
+    --color5 : #344856; /* Color del Parrafo */
+    --color6 : #F2F9F2; /* Color Verde Limon */
+
+    /* Tipografia */
+    /* --fuente1 : Arial, Sans-serif; */
+    --fuente1 : "Poppins", sans-serif;;
+
+    /* Interlineados */
+    --spacing1 : 1.8;
+}
+
+/* ------------------------------- */
+/* Selector universal de elementos */
+/* ------------------------------- */
+
+*{
+    /* Elimina los espacios predeterminados */
+    margin: 0;
+    padding: 0;
+    
+    /* Evita que un contenedor cambie de tamaño al agregar espacios */
+    box-sizing: border-box;
+    
+}
+
+/* ------------------ */
+/* Selectores tipo ID */
+/* ------------------ */
+#header {
+    background-color: var(--color4);
+    color: var(--color5);
+
+    box-shadow: 0 0 3px 0 var(--color2);
+
+}
+
+#about {
+    background-color: var(--Color3);
+    color: var(--color4);
+}
+
+#vision {
+    background-color: var(--color6);
+    color: var(--color5);
+}
+
+#tarifas {
+    background-color: var(--color6);
+    color: var(--color5);
+}
+
+#footer {
+    background-color: var(--color1);
+    color: var(--color2);
+}
+
+#footer a {
+    color: var(--color4);
+    text-decoration: none; /* Quitar el subrayado */
+}
+
+footer i {
+   font-size: 25px;
+   color: var(--Color3);
+
+}
+
+/* ------------------------ */
+/* Selectores tipo Etiqueta */
+/* ------------------------ */
+body {
+    font-family: var(--fuente1);
+    line-height: var(--spacing1);
+}
+
+/* Elimina los espacios que aparecen debajo del objeto */
+img, video{
+    display: block;
+}
+
+p {
+    margin-bottom: 20px;
+}
+
+/* ------------------- */
+/* Selector tipo Clase */
+/* ------------------- */
+
+/* Padding extra pequeño */
+.padding-xs {
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+/* Padding extra grande */
+.padding-xl {
+    padding-top: 90px;
+    padding-bottom: 90px;
+}
+
+/* Ajustar ancho del contenedor en pantalla */
+.container {
+    max-width: 70%;
+    margin: auto;
+
+}
+
+/* Responsive para imagenes */
+.img-fluid {
+    width: 100%;
+    height: auto;
+}
+
+/* Tamaño del logo */
+
+/* Responsive para videos */
+.vid-fluid {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+}
+
+/* Formatos de tabla */
+.tbl-tarifas {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.tbl-tarifas th {
+    background-color: var(--Color3);
+    color: var(--color4);
+    border: 1px solid var(--color2);
+    padding: 10px;
+}
+
+.tbl-tarifas td{
+    border: 1px solid var(--color2);
+    padding: 10px;
+
+}
+
+.tbl-tarifas tfoot {
+    font-size: 0.8rem; /* Tamaño relativo de la fuente */
+    text-align: right; /* Alineacion de texto */
+    font-style: italic; /* Estilo cursiva */
+    font-weight: bold; /* Estilo negrita */
+}
+
+.tbl-tarifas caption {
+    font-weight: bold;
+    text-align: left;
+    font-size: 1.1rem;
+    color: var(--Color3);
+}
+
+/* Flexbox para el footer */
+.footer-flexbox {
+    display: flex;  /* Activa el flexbox */
+    flex-direction: row;  /* Orientacion de los hijos en fila */
+    justify-content: space-between;
+}
+
+/* Flexbox de uso general */
+/* Flexbox padre */
+.row {
+    display: flex; /* Activa el flexbox */
+    flex-direction: row; /* Orientacion de los hijos en fila */
+
+    margin-left: -20px;
+    margin-right: -15px;
+}
+
+/* Flexbox para hijos */
+.col {
+    /* Permiten que los hijos tengan el mismo ancho */
+    flex-basis: 0;
+    flex-grow: 1;
+    /* Espacio entre columnas */
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+.service-buttom {
+    display: inline-block; /* Cada enlaze se tratara como una caja */
+    background-color: var(--Color3);
+    color: var(--color4);
+    padding: 15px 30px;  /* ponerlo de esa forma significa que el primero es padding top y bottom (15px) y el otro seria paddgin right y left (30px) */
+    /* Si solo pones padding y un numero de pixeles se le pone ese paading a los 4 lados */
+    text-decoration: none; /* Quita el subrayado */
+    transition: all 0.3s ease-in-out; /* esta transicion es para el cambio le ponemos cuanto queremos que tarde el cambio y el efecto de transicion ease-in-out */
+}
+
+/* Pseudoclase que se aplica cuando pase el mouse sobre el enlace que ya tiene una clase */
+.service-buttom:hover {
+    background-color: var(--color1);
+}
+
+
+/* Clases para estilizar el formulario */
+.form-control {
+    display: block; /* Se trabajara como una caja */
+    width: 100%;
+    padding: 10px 20px;
+    margin-bottom: 10px; /* Separa en 10px los recuadros del formulario */
+    font: inherit; /* Hereda la fuente del body */
+    border: none; /* Quita los bordes */
+    outline: none; /* Quita los otros vordes que aparecen cuando pasas el mouse */
+    border-bottom: 1px solid var(--Color3);
+}
+
+/* estilo para enlace en el formulario */
+.form-link {
+    color: var(--Color3);
+    text-decoration: none;
+}
+
+.form-submit {
+    background-color: var(--color1);
+    color: var(--color4);
+    padding: 15px 30px;
+    border: none;
+    font: inherit;
+    margin-top: 15px;
+    cursor: pointer;
+    text-transform: uppercase; /* transforma el texto sin cambiarlo uno y el uppercase lo convierte todo en mayusculas */
+    transition: all 0.3s ease-in-out; /* esta transicion es para el cambio le ponemos cuanto queremos que tarde el cambio y el efecto de transicion ease-in-out */
+}
+
+/* Pseudoclase que se aplica cuando pase el mouse sobre el enlace que ya tiene una clase */
+.form-submit:hover {
+    background-color: var(--Color3);
+}
+
+.form-control-noresize {
+    resize: none; 
+}
+
+/* Efectos visuales */
+
+#banner {
+    overflow: hidden; /*Permite que no invada mas espacio de su caja*/
+}
+
+#banner img {
+    transition: all 0.4s ease-in-out;
+
+}
+
+#banner img:hover {
+    transform: scale(1.1);
+}
+
+.card {
+    transform-style: preserve-3d;
+    backface-visibility: hidden; /*Determina si el lado de atras se va a ver o no*/
+    overflow: hidden;
+    background-color: var(--color6);
+    transition: all 0.4s ease-in-out;
+}
+
+.card:hover {
+    transform: translateY(10px) perspective(700px) rotatey(5deg); /*Colocarlo -10 se mueve hacia arriba y 10 hacia abajo*/
+    box-shadow: 0 10px 20px var(--color2); /*Permite poner sombra a las tarjetas*/
+}
+
+.card-container {
+    padding: 20px; /*Permite que el texto en la tarjeta no este ten pegado al borde, ajusta el contenido*/
+}
+
+.wobble-hor-bottom {
+	-webkit-animation: wobble-hor-bottom 5s infinite both;
+	        animation: wobble-hor-bottom 5s infinite both;
+}
+
+/* ----------------------------------------------
+ * Generated by Animista on 2026-5-12 11:57:20
+ * Licensed under FreeBSD License.
+ * See http://animista.net/license for more info. 
+ * w: http://animista.net, t: @cssanimista
+ * ---------------------------------------------- */
+
+/**
+ * ----------------------------------------
+ * animation wobble-hor-bottom
+ * ----------------------------------------
+ */
+@-webkit-keyframes wobble-hor-bottom {
+  0%,
+  100% {
+    -webkit-transform: translateX(0%);
+            transform: translateX(0%);
+    -webkit-transform-origin: 50% 50%;
+            transform-origin: 50% 50%;
+  }
+  15% {
+    -webkit-transform: translateX(-30px) rotate(-6deg);
+            transform: translateX(-30px) rotate(-6deg);
+  }
+  30% {
+    -webkit-transform: translateX(15px) rotate(6deg);
+            transform: translateX(15px) rotate(6deg);
+  }
+  45% {
+    -webkit-transform: translateX(-15px) rotate(-3.6deg);
+            transform: translateX(-15px) rotate(-3.6deg);
+  }
+  60% {
+    -webkit-transform: translateX(9px) rotate(2.4deg);
+            transform: translateX(9px) rotate(2.4deg);
+  }
+  75% {
+    -webkit-transform: translateX(-6px) rotate(-1.2deg);
+            transform: translateX(-6px) rotate(-1.2deg);
+  }
+}
+@keyframes wobble-hor-bottom {
+  0%,
+  100% {
+    -webkit-transform: translateX(0%);
+            transform: translateX(0%);
+    -webkit-transform-origin: 50% 50%;
+            transform-origin: 50% 50%;
+  }
+  15% {
+    -webkit-transform: translateX(-30px) rotate(-6deg);
+            transform: translateX(-30px) rotate(-6deg);
+  }
+  30% {
+    -webkit-transform: translateX(15px) rotate(6deg);
+            transform: translateX(15px) rotate(6deg);
+  }
+  45% {
+    -webkit-transform: translateX(-15px) rotate(-3.6deg);
+            transform: translateX(-15px) rotate(-3.6deg);
+  }
+  60% {
+    -webkit-transform: translateX(9px) rotate(2.4deg);
+            transform: translateX(9px) rotate(2.4deg);
+  }
+  75% {
+    -webkit-transform: translateX(-6px) rotate(-1.2deg);
+            transform: translateX(-6px) rotate(-1.2deg);
+  }
+}
+
+
+/* Slectores para estilizar la barra de navegacion y sus elementos */
+
+.nav-bar {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-log {
+    width: 200px;
+    height: auto;
+}
+
+.nav-menu-toggle {
+    font-size: 2rem; /*32px*/
+    cursor: pointer;
+
+    /* Ocultar el boton temporalmentr */
+    display: none;
+} 
+
+.nav-menu {
+    display: flex;
+    flex-direction: row;
+}
+
+.nav-menu-link {
+    display: inline-block; /*Trata cada enlace como una caja*/
+    color: var(--color5);
+    padding: 5px 15px;
+    text-decoration: none;
+    border-radius: 20px;
+    transition: all 0.4s ease-in-out;
+}
+
+.nav-menu-link:hover {
+    background-color: var(--Color3);
+    color: var(--color4);
+}
+
+.nav-menu-link-active {
+    background-color: var(--Color3);
+    color: var(--color4);
+}
+
+.sticky-top {
+    /*Deja el elemento pegado cuando llegue a la posicion 0 de la parte superior de la ventana*/
+    position: sticky;
+    top: 0px;
+
+    /*Controla la profundidad de la caja. Mientras mas alto sea el numero, mas "encima" se mostrara la caja*/
+    z-index: 1000;
+}
